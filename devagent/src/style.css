@@ -1,0 +1,150 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  width: min(1280px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+.hero {
+  margin-bottom: 20px;
+}
+
+.hero-title,
+.panel-title,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero h1,
+.panel h2,
+.error-card h3 {
+  margin: 0;
+}
+
+.sub,
+.hint {
+  color: #64748b;
+  margin: 0;
+}
+
+.hero-text {
+  max-width: 880px;
+  color: #475569;
+  line-height: 1.8;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+textarea {
+  width: 100%;
+  min-height: 360px;
+  margin-top: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 14px;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #475569;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.chips span,
+.error-card span {
+  background: #f1f5f9;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.stat ul,
+.error-card ul,
+.flow,
+.suggestions {
+  line-height: 1.8;
+  color: #475569;
+}
+
+.cards {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.error-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.error-card pre,
+.report {
+  overflow: auto;
+  background: #020617;
+  color: #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.report {
+  max-height: 520px;
+}
+
+@media (max-width: 900px) {
+  .two,
+  .three {
+    grid-template-columns: 1fr;
+  }
+}

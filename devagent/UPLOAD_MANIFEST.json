@@ -1,0 +1,29 @@
+{
+  "project_name": "devagent_github_ready",
+  "created_for": "GitHub upload",
+  "checks": {
+    "required_files": true,
+    "no_node_modules": true,
+    "no_dist": true,
+    "fixed_multiline_string": true,
+    "readme_core_pain_points": true,
+    "readme_core_logic_flow": true,
+    "readme_long_chain": true,
+    "readme_multi_agent": true,
+    "tests_added": true
+  },
+  "files": [
+    ".gitignore",
+    "CHECKLIST.md",
+    "README.md",
+    "index.html",
+    "package.json",
+    "src/App.tsx",
+    "src/devAgent.test.ts",
+    "src/devAgent.ts",
+    "src/main.tsx",
+    "src/style.css",
+    "tsconfig.json",
+    "vite.config.ts"
+  ]
+}
